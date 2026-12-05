@@ -180,7 +180,7 @@ footer {
   min-height: min(760px, calc(100vh - 78px));
   padding: 86px 6vw 94px;
   display: grid;
-  grid-template-columns: 1fr .92fr;
+  grid-template-columns: 1fr 1.05fr;
   align-items: center;
   gap: 5vw;
   overflow: hidden;
@@ -263,9 +263,10 @@ footer {
 .hero-art img {
   display: block;
   width: 100%;
-  height: 520px;
+  height: auto;
+  aspect-ratio: 3 / 2;
   object-fit: cover;
-  object-position: 68% center;
+  object-position: center;
 }
 
 .hero-art figcaption {
@@ -539,7 +540,7 @@ footer .logo-mark {
   }
 
   .hero-art img {
-    height: 420px;
+    aspect-ratio: 4 / 3;
   }
 
   .solution-grid {
@@ -595,7 +596,7 @@ footer .logo-mark {
   }
 
   .hero-art img {
-    height: 280px;
+    aspect-ratio: 3 / 2;
   }
 
   .hero-foot {
