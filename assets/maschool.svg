@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f3f5ff"/>
+      <stop offset="1" stop-color="#dce8f8"/>
+    </linearGradient>
+    <linearGradient id="school" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1d2f35"/>
+      <stop offset="1" stop-color="#2f7b95"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="48" fill="url(#bg)"/>
+  <circle cx="814" cy="210" r="118" fill="#fff" opacity=".58"/>
+  <path d="M170 460 512 254l342 206v390H170z" fill="#fff" stroke="#1d2f35" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M140 464 512 238l372 226" fill="none" stroke="url(#school)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M425 850V604a87 87 0 0 1 174 0v246" fill="#d7f4fb" stroke="#1d2f35" stroke-width="18"/>
+  <path d="M267 536h76v92h-76zM681 536h76v92h-76zM267 694h76v92h-76zM681 694h76v92h-76z" fill="#61ccef" stroke="#1d2f35" stroke-width="14"/>
+  <path d="M511 188v-65m-45 65h90" fill="none" stroke="#1d2f35" stroke-width="18" stroke-linecap="round"/>
+  <path d="M512 124c0-52 60-52 60-99-42 12-73 47-60 99z" fill="#38a879"/>
+  <text x="88" y="945" fill="#1d2f35" font-family="Arial, sans-serif" font-size="54" font-weight="700">MASCHOOL</text>
+</svg>

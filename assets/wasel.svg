@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e6f8f6"/>
+      <stop offset="1" stop-color="#b9e6e1"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1d2f35"/>
+      <stop offset="1" stop-color="#2f7b95"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="48" fill="url(#bg)"/>
+  <circle cx="810" cy="205" r="118" fill="#fff" opacity=".55"/>
+  <path d="M92 754c143-82 254-103 374-64 118 39 205 35 466-103" fill="none" stroke="#61ccef" stroke-width="24" stroke-linecap="round"/>
+  <path d="M92 754c143-82 254-103 374-64 118 39 205 35 466-103" fill="none" stroke="#fff" stroke-dasharray="2 42" stroke-width="10" stroke-linecap="round"/>
+  <path d="M227 428h300l72 70v213H227z" fill="#fff" stroke="#1d2f35" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M227 428l151 70h221l-72-70z" fill="#d7f4fb" stroke="#1d2f35" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M378 498v212" fill="none" stroke="#1d2f35" stroke-width="18"/>
+  <path d="M379 498l-152-70v213l152 69z" fill="#c6edf1" opacity=".8"/>
+  <path d="M449 377h126l39 39v87H449z" fill="url(#box)" stroke="#1d2f35" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M449 377l62 39h103l-39-39z" fill="#61ccef" stroke="#1d2f35" stroke-width="16" stroke-linejoin="round"/>
+  <circle cx="782" cy="666" r="86" fill="#fff" stroke="#1d2f35" stroke-width="18"/>
+  <path d="M738 666l30 30 58-67" fill="none" stroke="#38a879" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="88" y="160" fill="#1d2f35" font-family="Arial, sans-serif" font-size="54" font-weight="700">WASEL</text>
+</svg>
