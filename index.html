@@ -8,18 +8,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Maapp, accueil"><span>ma</span>app<span class="brand-dot">.</span></a>
+    <a class="brand" href="#top" aria-label="Maapp.tech, accueil"><img class="logo-mark" src="assets/logo.svg" alt=""><span class="brand-name"><span class="wordmark"><span>ma</span>app<span class="brand-dot">.</span></span><span class="brand-domain">tech</span></span></a>
     <nav class="desktop-nav" aria-label="Navigation principale">
       <a href="#expertise">Expertise</a>
       <a href="#solutions">Solutions</a>
       <a href="#apropos">À propos</a>
     </nav>
     <a class="header-cta" href="#contact">Parlons de votre projet <span>↗</span></a>
-    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false"></button>
   </header>
 
   <main id="top">
@@ -30,13 +31,10 @@
         <p class="hero-text">Nous imaginons et construisons des expériences digitales qui rendent les marques plus utiles, plus belles et plus mémorables.</p>
         <a class="button button-dark" href="#contact">Démarrer un projet <span>↗</span></a>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="orb orb-one"></div>
-        <div class="orb orb-two"></div>
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="art-label">MAAPP<br><small>CREATE / MOVE / GROW</small></div>
-      </div>
+      <figure class="hero-art">
+        <img src="assets/hero.jpg" alt="Bureau lumineux du studio Maapp, avec vue sur Casablanca" width="1536" height="1024">
+        <figcaption><strong>Casablanca</strong><span>Studio indépendant</span></figcaption>
+      </figure>
       <div class="hero-foot"><span>↓</span> Faites défiler pour découvrir</div>
     </section>
 
@@ -58,17 +56,21 @@
     <section class="solutions-showcase" id="solutions">
       <div class="section-heading"><p class="eyebrow">03 — Nos solutions</p><p class="section-note">Des produits digitaux conçus pour le terrain.</p></div>
       <div class="solution-grid">
-        <a class="solution-card solution-purple" href="http://7jlpeukmnlonxrnqyni4ohrg.179.67.206.189.sslip.io/" target="_blank" rel="noopener">
-          <span class="solution-tag">Gestion de copropriété</span><h3>MaSyndic <span>↗</span></h3><p>Cotisations, dépenses, documents et assemblées pour les syndics au Maroc.</p>
+        <a class="solution-card" href="http://7jlpeukmnlonxrnqyni4ohrg.179.67.206.189.sslip.io/" target="_blank" rel="noopener">
+          <img src="assets/syndic.jpg" alt="" width="1024" height="1024">
+          <span class="solution-body"><span class="solution-tag">Gestion de copropriété</span><h3>MaSyndic <span>↗</span></h3><p>Cotisations, dépenses, documents et assemblées pour les syndics au Maroc.</p></span>
         </a>
-        <a class="solution-card solution-lime" href="http://lkludto9yrgladadop8plbsa.179.67.206.189.sslip.io/" target="_blank" rel="noopener">
-          <span class="solution-tag">Clubs et studios de sport</span><h3>TempoClub <span>↗</span></h3><p>Planning, réservations et suivi des membres pour les clubs et studios marocains.</p>
+        <a class="solution-card" href="http://lkludto9yrgladadop8plbsa.179.67.206.189.sslip.io/" target="_blank" rel="noopener">
+          <img src="assets/tempo.jpg" alt="" width="1024" height="1024">
+          <span class="solution-body"><span class="solution-tag">Clubs et studios de sport</span><h3>TempoClub <span>↗</span></h3><p>Planning, réservations et suivi des membres pour les clubs et studios marocains.</p></span>
         </a>
-        <a class="solution-card solution-dark" href="http://iemdsegzxlebxev7nvla13ob.179.67.206.189.sslip.io/" target="_blank" rel="noopener">
-          <span class="solution-tag">Immobilier professionnel</span><h3>Nexa Immo <span>↗</span></h3><p>Annonces de bureaux, locaux, entrepôts et terrains au Maroc, avec un espace pour les agences.</p>
+        <a class="solution-card" href="http://iemdsegzxlebxev7nvla13ob.179.67.206.189.sslip.io/" target="_blank" rel="noopener">
+          <img src="assets/immo.jpg" alt="" width="1024" height="1024">
+          <span class="solution-body"><span class="solution-tag">Immobilier professionnel</span><h3>Nexa Immo <span>↗</span></h3><p>Annonces de bureaux, locaux, entrepôts et terrains au Maroc, avec un espace pour les agences.</p></span>
         </a>
-        <a class="solution-card solution-coral" href="https://maapp.tech/" target="_blank" rel="noopener">
-          <span class="solution-tag">Factoura · Gestion commerciale</span><h3>Facturer, piloter<br>et grandir <span>↗</span></h3><p>Devis, factures, stock et trésorerie pour les commerçants marocains.</p>
+        <a class="solution-card" href="https://maapp.tech/" target="_blank" rel="noopener">
+          <img src="assets/factoura.jpg" alt="" width="1024" height="1024">
+          <span class="solution-body"><span class="solution-tag">Factoura · Gestion commerciale</span><h3>Facturer, piloter<br>et grandir <span>↗</span></h3><p>Devis, factures, stock et trésorerie pour les commerçants marocains.</p></span>
         </a>
       </div>
     </section>
@@ -79,7 +81,7 @@
       <a class="contact-link" href="mailto:hello@maapp.tech">hello@maapp.tech <span>↗</span></a>
     </section>
   </main>
-  <footer><a class="brand" href="#top"><span>ma</span>app<span class="brand-dot">.</span></a><span>© 2025 Maapp Studio</span><span>Casablanca · Maroc</span></footer>
+  <footer><a class="brand" href="#top" aria-label="Maapp.tech, accueil"><img class="logo-mark" src="assets/logo.svg" alt=""><span class="brand-name"><span class="wordmark"><span>ma</span>app<span class="brand-dot">.</span></span><span class="brand-domain">tech</span></span></a><span>© 2025 Maapp Studio</span><span>Casablanca · Maroc</span></footer>
   <script src="script.js"></script>
 </body>
 </html>
